@@ -1,3 +1,3 @@
-# Welcome to the KJ-NeoForge-Course-1.21.X-M1 wiki!
+# KJ-NeoForge-Course-1.21.X-M1 wiki!
 This mod represents my progress on [this course](https://courses.kaupenjoe.net/p/modding-by-kaupenjoe-neoforge-modding-for-minecraft-1-21-x) from Kaupenjoe.<br>
 As exercise i added also something from his youtube series [Forge 1.21](https://www.youtube.com/playlist?list=PLKGarocXCE1GspJBXQEGuhazihZCSSLmK), [NeoForge 1.21](https://www.youtube.com/playlist?list=PLKGarocXCE1G6CQOoiYdMVx-E1d9F_itF), [Fabric 1.21](https://www.youtube.com/playlist?list=PLKGarocXCE1H_HxOYihQMq0mlpqiUJj4L)
