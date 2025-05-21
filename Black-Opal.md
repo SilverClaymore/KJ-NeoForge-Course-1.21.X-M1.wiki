@@ -4,6 +4,7 @@
 
 ![image](https://github.com/user-attachments/assets/870d307b-5963-44db-b741-7882c7366753)
 
+### Items
 <table>
   <tr><th>Item Name</th><th>Completed</th></tr>
   <tr><td>RAW_BLACK_OPAL</td><th>V</th></tr>
@@ -35,6 +36,7 @@
   <tr><td>PENGUIN_SPAWN_EGG</td><th>V</th></tr>
 </table>
 
+### Blocks
 <table>
   <tr><th>Block Name</th><th>Completed</th></tr>
   <tr><td>BLACK_OPAL_BLOCK</td><th>V</th></tr>
@@ -73,6 +75,5 @@
   <tr><td>PEDESTAL</td><th>V</th></tr>
 </table>
 
-
-Items on a Wall<br>
+### Items on a Wall
 ![image](https://github.com/user-attachments/assets/84dd19e0-3aea-4dcd-a92b-2c1bc5a25597)
