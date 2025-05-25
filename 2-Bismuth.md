@@ -41,3 +41,6 @@
   <tr><td>BISMUTH_DOOR</td><th>V</th></tr>
   <tr><td>BISMUTH_TRAPDOOR</td><th>V</th></tr>
 </table>
+
+### Items on a Wall
+![image](https://github.com/user-attachments/assets/ec3d941d-ecb1-49cd-8dcc-99f30327f9d0)
